@@ -1,0 +1,10 @@
+# Dependances Composer
+/vendor/
+
+# Fichiers sensibles
+.env
+
+# Fichiers temporaires
+*.log
+.DS_Store
+
