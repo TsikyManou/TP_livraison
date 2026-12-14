@@ -49,7 +49,7 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Manevasoa|Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Tsiky | Fait | |
 | [x] | Connexion à la base configurée et testée |Manevasoa | Fait | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme |Tsiky | Fait | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
