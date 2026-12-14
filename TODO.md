@@ -15,14 +15,14 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
+| Étudiant 1 : nom, prénom |ANDRIAMANDIMBY Manevasoa |
+| Étudiant 1 : numéro étudiant | ETU004786|
+| Étudiant 1 : user Git | TsikyManou|
+| Étudiant 2 : nom, prénom |RANDRIAMANANA Tsiky Manovontsoa |
+| Étudiant 2 : numéro étudiant |ETU004847 |
+| Étudiant 2 : user Git |Manevasoa |
+| SGBD choisi (MySQL ou PostgreSQL) |MySQL |
+| Lien du dépôt Git |github.com/TsikyManou/TP_livraison |
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -46,8 +46,8 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Manevasoa|Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Tsiky | Fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
